@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>キャラ紹介</title>
+<style>
+  body {
+    font-family: sans-serif;
+    background: #f5f5f5;
+    text-align: center;
+  }
+
+  .container {
+    position: relative;
+    display: inline-block;
+    margin-top: 20px;
+  }
+
+  .main-img {
+    max-width: 100%;
+    border-radius: 12px;
+  }
+
+  .char {
+    position: absolute;
+    border-radius: 12px;
+    transition: 0.2s;
+    cursor: pointer;
+  }
+
+  .char:hover {
+    outline: 3px solid #00bfff;
+    background: rgba(0, 191, 255, 0.15);
+  }
+
+  .popup {
+    position: absolute;
+    background: #fff;
+    padding: 10px 14px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    display: none;
+    width: 220px;
+    z-index: 10;
+    text-align: left;
+  }
+
+  .char:hover + .popup {
+    display: block;
+  }
+</style>
+</head>
+<body>
+
+<h1>キャラクター紹介</h1>
+
+<div class="container">
+  <img src="your-image.png" class="main-img">
+
+  <!-- キャラ1 -->
+  <div class="char" style="top:50px; left:40px; width:120px; height:400px;"></div>
+  <div class="popup" style="top:40px; left:170px;">
+    <b>キャラ1</b><br>
+    クールな青年。無口だが優しい一面もある。
+  </div>
+
+  <!-- キャラ2 -->
+  <div class="char" style="top:60px; left:180px; width:120px; height:380px;"></div>
+  <div class="popup" style="top:40px; left:310px;">
+    <b>キャラ2</b><br>
+    明るく元気なムードメーカー。
+  </div>
+
+  <!-- キャラ3 -->
+  <div class="char" style="top:40px; left:330px; width:130px; height:420px;"></div>
+  <div class="popup" style="top:40px; left:470px;">
+    <b>キャラ3</b><br>
+    リーダー気質で頼れる存在。
+  </div>
+
+  <!-- 追加したい場合はここをコピペして増やす -->
+</div>
+
+</body>
+</html>
